@@ -1,0 +1,17 @@
+{
+  "name": "saksham weather",
+  "version": "1.0.0",
+  "description": "A simple weather app where you can find your city temp and weather condition",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app.js"
+  },
+  "author": "saksham sagar",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "hbs": "^4.2.0",
+    "node-fetch": "^2.7.0"
+  }
+}
